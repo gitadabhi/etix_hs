@@ -1,2 +1,1 @@
-# etixhs
 # etix_hs
